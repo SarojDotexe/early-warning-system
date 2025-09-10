@@ -1,0 +1,54 @@
+{
+  "short_name": "Health Surveillance NE",
+  "name": "Smart Health Surveillance System - North East India",
+  "description": "Monitor water-borne diseases and community health in rural North East India",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#059669",
+  "background_color": "#f8fafc",
+  "categories": ["health", "medical", "surveillance"],
+  "lang": "en-IN",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Health Survey",
+      "short_name": "Survey",
+      "description": "Submit household health survey",
+      "url": "/survey",
+      "icons": [{ "src": "/logo192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Village Status",
+      "short_name": "Status",
+      "description": "Check village health status",
+      "url": "/status",
+      "icons": [{ "src": "/logo192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "ASHA Dashboard",
+      "short_name": "ASHA",
+      "description": "ASHA worker data collection",
+      "url": "/asha",
+      "icons": [{ "src": "/logo192.png", "sizes": "192x192" }]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles for multilingual support */
+@layer base {
+  html {
+    font-family: 'Inter', 'Noto Sans', system-ui, sans-serif;
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  /* Bengali/Assamese text styling */
+  .font-bengali {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-feature-settings: 'liga' on, 'calt' on;
+  }
+
+  /* Hindi text styling */
+  .font-hindi {
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-feature-settings: 'liga' on, 'calt' on;
+  }
+
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Custom scrollbar for webkit browsers */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+
+  /* Focus styles for accessibility */
+  *:focus {
+    outline: 2px solid #059669;
+    outline-offset: 2px;
+  }
+
+  /* Remove focus outline for mouse users */
+  .js-focus-visible :focus:not(.focus-visible) {
+    outline: none;
+  }
+}
+
+@layer components {
+  /* Button variants */
+  .btn-primary {
+    @apply bg-primary-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-primary-700 focus:bg-primary-700 focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-800 px-4 py-2 rounded-lg font-medium hover:bg-gray-300 focus:bg-gray-300 focus:ring-2 focus:ring-gray-500 focus:ring-offset-2 transition-colors duration-200;
+  }
+
+  .btn-success {
+    @apply bg-risk-green text-white px-4 py-2 rounded-lg font-medium hover:bg-green-600 focus:bg-green-600 focus:ring-2 focus:ring-green-500 focus:ring-offset-2 transition-colors duration-200;
+  }
+
+  .btn-warning {
+    @apply bg-risk-orange text-white px-4 py-2 rounded-lg font-medium hover:bg-amber-600 focus:bg-amber-600 focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 transition-colors duration-200;
+  }
+
+  .btn-danger {
+    @apply bg-risk-red text-white px-4 py-2 rounded-lg font-medium hover:bg-red-600 focus:bg-red-600 focus:ring-2 focus:ring-red-500 focus:ring-offset-2 transition-colors duration-200;
+  }
+
+  /* Card component */
+  .card {
+    @apply bg-white rounded-xl shadow-card border border-gray-200;
+  }
+
+  .card-header {
+    @apply px-6 py-4 border-b border-gray-200;
+  }
+
+  .card-body {
+    @apply px-6 py-4;
+  }
+
+  .card-footer {
+    @apply px-6 py-4 border-t border-gray-200 bg-gray-50 rounded-b-xl;
+  }
+
+  /* Form elements */
+  .form-input {
+    @apply block w-full px-3 py-2 border border-gray-300 rounded-lg text-gray-900 placeholder-gray-500 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors duration-200;
+  }
+
+  .form-select {
+    @apply block w-full px-3 py-2 pr-10 border border-gray-300 bg-white rounded-lg text-gray-900 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors duration-200;
+  }
+
+  .form-textarea {
+    @apply block w-full px-3 py-2 border border-gray-300 rounded-lg text-gray-900 placeholder-gray-500 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors duration-200;
+  }
+
+  .form-checkbox {
+    @apply h-4 w-4 text-primary-600 border-gray-300 rounded focus:ring-primary-500 focus:ring-offset-0 transition-colors duration-200;
+  }
+
+  .form-radio {
+    @apply h-4 w-4 text-primary-600 border-gray-300 focus:ring-primary-500 focus:ring-offset-0 transition-colors duration-200;
+  }
+
+  /* Status badges */
+  .status-green {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800;
+  }
+
+  .status-orange {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-100 text-amber-800;
+  }
+
+  .status-red {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800;
+  }
+
+  /* Loading spinner */
+  .spinner {
+    @apply animate-spin rounded-full border-2 border-gray-200 border-t-primary-600;
+  }
+
+  /* Mobile-first responsive grid */
+  .responsive-grid {
+    @apply grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4;
+  }
+
+  /* Skip link for accessibility */
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-primary-600 text-white px-4 py-2 rounded-lg z-50;
+  }
+}
+
+@layer utilities {
+  /* Text utilities for different languages */
+  .text-bengali {
+    font-family: 'Noto Sans Bengali', sans-serif;
+  }
+
+  .text-assamese {
+    font-family: 'Noto Sans Bengali', sans-serif;
+  }
+
+  .text-hindi {
+    font-family: 'Noto Sans Devanagari', sans-serif;
+  }
+
+  /* Risk level colors */
+  .text-risk-green {
+    color: #22c55e;
+  }
+
+  .text-risk-orange {
+    color: #f59e0b;
+  }
+
+  .text-risk-red {
+    color: #ef4444;
+  }
+
+  .bg-risk-green {
+    background-color: #22c55e;
+  }
+
+  .bg-risk-orange {
+    background-color: #f59e0b;
+  }
+
+  .bg-risk-red {
+    background-color: #ef4444;
+  }
+
+  /* Offline indicator */
+  .offline-indicator {
+    @apply fixed top-0 left-0 right-0 bg-red-600 text-white text-center py-2 text-sm font-medium z-50 transform -translate-y-full transition-transform duration-300;
+  }
+
+  .offline-indicator.show {
+    @apply translate-y-0;
+  }
+
+  /* Print styles */
+  @media print {
+    .no-print {
+      display: none !important;
+    }
+    
+    .print-only {
+      display: block !important;
+    }
+  }
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Leaflet map custom styles */
+.leaflet-container {
+  @apply rounded-lg;
+}
+
+.leaflet-popup-content-wrapper {
+  @apply rounded-lg;
+}
+
+.leaflet-popup-content {
+  @apply text-sm;
+}
+
+/* Custom marker colors for risk levels */
+.marker-green {
+  filter: hue-rotate(90deg);
+}
+
+.marker-orange {
+  filter: hue-rotate(30deg);
+}
+
+.marker-red {
+  filter: hue-rotate(0deg);
+}

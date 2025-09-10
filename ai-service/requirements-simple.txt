@@ -1,0 +1,5 @@
+# Simplified requirements for quick demo without C++ compilation
+flask==2.3.2
+flask-cors==4.0.0
+python-dateutil==2.8.2
+requests==2.31.0
